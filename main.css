@@ -1,0 +1,19 @@
+.box{
+    display: inline-block;
+    width: 200px;
+    height: 200px;
+    border: 2px solid green;
+    margin: 10px;
+}
+.box-green{
+    background-color: green;
+}
+.box-blue{
+    background-color: blue;
+}
+.box-yellow{
+    background-color: yellow;
+}
+.box-red{
+    background-color:red;
+}
